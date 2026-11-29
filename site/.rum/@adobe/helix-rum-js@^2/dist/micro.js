@@ -13,7 +13,7 @@ if (r.isSelected || ((w && Math.random() * w < 1) && (r.isSelected = true))) {
   for (var a of c.attributes) n.setAttribute(a.name, a.value);
   n.src = d.script || c.src.replace(/\/micro\.js$/, '/rum-standalone.js');
   if (c.integrity) {
-    n.setAttribute('integrity', 'sha384-LNC5pSYMoVO4cIzvknTO3eHoN9aQU/c5/lIQrQsfM+hI/znTXCtbI28OfPeFIcBd');
+    n.setAttribute('integrity', 'sha384-VL1EQeCIoGy64h5JTu1w3YuZHe6QuQZWcpXaXuYO5VfmhJV8/9WdgGLF/56VceUV');
     n.setAttribute('crossorigin', 'anonymous');
   }
   document.head.append(n);
